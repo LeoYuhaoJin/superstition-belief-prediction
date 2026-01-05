@@ -330,9 +330,9 @@ If you use this project in your research, please cite:
 ```bibtex
 @software{superstition_prediction_2025,
   title={Superstition Belief Prediction from Verbal Responses},
-  author={Your Name},
+  author={Yuhao Jin},
   year={2025},
-  url={https://github.com/yourusername/superstition-prediction}
+  url={https://github.com/LeoYuhaoJin/superstition-prediction}
 }
 ```
 
@@ -342,7 +342,7 @@ MIT License - see LICENSE file for details
 
 ## Contact
 
-For questions or collaborations, contact: your.email@example.com
+For questions or collaborations, contact: leoyuhaojin@gmail.com
 
 ## Acknowledgments
 
